@@ -34,5 +34,13 @@
     ],
     "class-methods-use-this": "warn",
     "no-underscore-dangle": "off"
-  }
+  },
+  "overrides": [
+    {
+      "files": ["tests/**/*.spec.js"], // Or *.test.js
+      "env": {
+        "mocha": true
+      }
+    }
+  ]
 }
